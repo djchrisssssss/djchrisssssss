@@ -58,6 +58,9 @@ Independent researcher building AI-collaborative research frameworks across **UA
 #### DeFi / Engineering
 - **🏦 [Scallop](https://scallop.io)** | [GitHub](https://github.com/scallop-io) — next-gen money market powered by Sui
 
+#### Creative Coding
+- **🕷️ [Spiderweb Physics](https://github.com/djchrisssssss/spiderweb-physics)** — a procedurally generated, biologically-tuned orb-web on real verlet physics, with a black-widow spider that hunts, wraps, and feeds on insects that fly onto the web `AI-collaborative`
+
 #### Independent Research
 - **🛸 [Reverse Engineering the Dynamics of UFOs](https://github.com/djchrisssssss/ufo-dynamics-reverse-engineering)** — UFO 動力學之逆向工程：a physics-based assessment of UAP observables, propulsion hypotheses, and the real engineering/material constraints behind advanced aerospace claims ([DOI](https://doi.org/10.5281/zenodo.19138271)) `AI-collaborative`
 - **🌌 [Cosmic Diaspora Hypothesis](https://github.com/djchrisssssss/cosmic-diaspora-hypothesis)** — 宇宙播遷假說：cosmic life diffusion, civilization evolution, and extraterrestrial phenomenon structure hypothesis ([DOI](https://doi.org/10.5281/zenodo.18965614)) `AI-collaborative`
