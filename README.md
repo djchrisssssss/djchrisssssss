@@ -95,7 +95,9 @@ Independent researcher building AI-collaborative research frameworks across **UA
 
 ### 🌐 **Links**
 [![Website](https://img.shields.io/badge/Scallop.io-011829?style=flat&logo=google-chrome&logoColor=white)](https://scallop.io)
-[![X](https://img.shields.io/badge/@djchrisssssss-blue?style=flat&logo=twitter&logoColor=white)](https://x.com/djchrisssssss)
+[![X](https://img.shields.io/badge/@0xkrislai-000000?style=flat&logo=x&logoColor=white)](https://x.com/0xkrislai)
+[![Threads](https://img.shields.io/badge/@krisl.ai-000000?style=flat&logo=threads&logoColor=white)](https://www.threads.com/@krisl.ai)
+[![ORCID](https://img.shields.io/badge/ORCID-0009--0000--2223--4826-A6CE39?style=flat&logo=orcid&logoColor=white)](https://orcid.org/0009-0000-2223-4826)
 [![Email](https://img.shields.io/badge/kriss%40scallop.io-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:kriss@scallop.io)
 
 ---
